@@ -1,0 +1,1 @@
+var json_Places_6 = {"type":"FeatureCollection","name":"Places_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"osm_id":"198447497","code":1002.0,"fclass":"town","population":"20000","name":"El Bolsón"},"geometry":{"type":"Point","coordinates":[-71.5348197,-41.9649027]}}]}
